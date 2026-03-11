@@ -1,0 +1,7 @@
+{
+  "name": "MediSafe AI",
+  "description": "Advanced AI Emergency Medical Assistant for symptom analysis, first-aid guidance, and locating nearby medical help.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
